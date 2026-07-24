@@ -1,0 +1,11 @@
+## Title: Guidelime_TBC_Mage_AoE
+## Author: Jules
+## Version: 1.0.0
+## Interface: 20504
+## Dependencies: Guidelime
+## Notes: Ultimate TBC Classic Mage AoE Leveling Guide 1-70 (Alliance Gnome)
+
+Part1_1-22.lua
+Part2_22-42.lua
+Part3_42-58.lua
+Part4_58-70.lua
